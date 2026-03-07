@@ -65,8 +65,8 @@ const About = () => {
     aboutContainer: {
       width: "100vw",
       minHeight: "100vh",
-      padding: "60px 0 40px",
-      background: "linear-gradient(120deg, #f8fafc 0%, #e0eafc 100%)",
+      padding: "80px 0 40px",
+      background: "#ffffff",
       boxSizing: "border-box",
       fontFamily: "'Poppins', 'Segoe UI', Arial, sans-serif",
       position: "relative",
@@ -90,8 +90,8 @@ const About = () => {
       width: "320px",
       height: "320px",
       borderRadius: "50%",
-      background: "linear-gradient(120deg, #cfd9df 0%, #e2ebf0 100%)",
-      opacity: 0.12,
+      background: "linear-gradient(120deg, #FFEDD5 0%, #FED7AA 100%)",
+      opacity: 0.50,
       animation: "float 7s ease-in-out infinite",
     },
 
@@ -102,8 +102,8 @@ const About = () => {
       width: "220px",
       height: "220px",
       borderRadius: "40px",
-      background: "linear-gradient(120deg, #f8fafc 0%, #e0eafc 100%)",
-      opacity: 0.10,
+      background: "linear-gradient(120deg, #FFF7ED 0%, #FFEDD5 100%)",
+      opacity: 0.60,
       animation: "float 5s ease-in-out infinite reverse",
       transform: "rotate(35deg)",
     },
@@ -142,17 +142,14 @@ const About = () => {
       fontSize: "3.2rem",
       fontWeight: 900,
       marginBottom: "18px",
-      background: "linear-gradient(120deg, #667eea, #89f7fe, #f093fb)",
-      WebkitBackgroundClip: "text",
-      WebkitTextFillColor: "transparent",
-      textShadow: "0 2px 12px rgba(0,0,0,0.10)",
+      color: "#1C1917",
       letterSpacing: "-0.01em",
     },
 
     heroSubtitle: {
       fontSize: "1.18rem",
       fontWeight: 400,
-      color: "#4a5a6a",
+      color: "#78716C",
       marginBottom: "32px",
       lineHeight: 1.7,
       maxWidth: "540px",
@@ -163,9 +160,7 @@ const About = () => {
       fontSize: "2.2rem",
       fontWeight: 700,
       marginBottom: "22px",
-      background: "linear-gradient(120deg, #667eea, #89f7fe)",
-      WebkitBackgroundClip: "text",
-      WebkitTextFillColor: "transparent",
+      color: "#F97316",
       position: "relative",
     },
 
@@ -173,7 +168,7 @@ const About = () => {
       fontSize: "1.08rem",
       lineHeight: 1.8,
       marginBottom: "32px",
-      color: "#5a6c7d",
+      color: "#57534E",
       maxWidth: "700px",
       margin: "0 auto 32px",
     },
@@ -185,7 +180,8 @@ const About = () => {
       marginBottom: "60px",
       padding: "40px",
       borderRadius: "20px",
-      background: "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
+      background: "linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 100%)",
+      border: "1px solid #FED7AA",
     },
 
     statCard: {
@@ -193,21 +189,22 @@ const About = () => {
       padding: "20px",
       borderRadius: "15px",
       background: "rgba(255,255,255,0.96)",
-      boxShadow: "0 10px 30px rgba(175, 200, 255, 0.10)",
+      boxShadow: "0 10px 30px rgba(249,115,22,0.08)",
       transition: "box-shadow 0.3s, transform 0.3s",
+      border: "1px solid #FFEDD5",
     },
 
     statNumber: {
       fontSize: "2.5rem",
       fontWeight: "800",
-      color: "#667eea",
+      color: "#F97316",
       marginBottom: "5px",
       display: "block",
     },
 
     statLabel: {
       fontSize: "1rem",
-      color: "#5a6c7d",
+      color: "#78716C",
       fontWeight: "600",
     },
 
@@ -221,14 +218,15 @@ const About = () => {
     featureCard: {
       padding: "30px",
       borderRadius: "20px",
-      background: "linear-gradient(135deg, #b7f8db 0%, #f5f7fa 100%)",
+      background: "#FFF7ED",
       transition: "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
       cursor: "pointer",
-      boxShadow: "0 10px 40px rgba(175, 200, 255, 0.10)",
+      boxShadow: "0 4px 20px rgba(249,115,22,0.08)",
       fontWeight: "600",
-      color: "#2d3a4a",
+      color: "#1C1917",
       position: "relative",
       overflow: "hidden",
+      border: "1px solid #FFEDD5",
     },
 
     featureIcon: {
@@ -241,11 +239,12 @@ const About = () => {
       fontSize: "1.3rem",
       fontWeight: "700",
       marginBottom: "10px",
+      color: "#1C1917",
     },
 
     featureDescription: {
       fontSize: "0.95rem",
-      opacity: 0.9,
+      color: "#78716C",
       lineHeight: "1.5",
     },
 
@@ -253,14 +252,16 @@ const About = () => {
       marginTop: "60px",
       padding: "40px",
       borderRadius: "25px",
-      background: "linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)",
+      background: "linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 100%)",
       fontWeight: "600",
-      fontSize: "1.3rem",
-      boxShadow: "0 20px 60px rgba(175, 200, 255, 0.18)",
+      fontSize: "1.2rem",
+      boxShadow: "0 8px 32px rgba(249,115,22,0.10)",
       transition: "all 0.4s ease",
-      color: "#2d3a4a",
+      color: "#44403C",
       position: "relative",
       overflow: "hidden",
+      border: "1px solid #FED7AA",
+      lineHeight: "1.8",
     },
 
     impactIcon: {
@@ -274,13 +275,13 @@ const About = () => {
       padding: "18px 50px",
       borderRadius: "50px",
       border: "none",
-      background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      background: "linear-gradient(90deg, #F97316 0%, #EA580C 100%)",
       color: "#fff",
       fontWeight: "700",
       fontSize: "1.1rem",
       cursor: "pointer",
-      transition: "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
-      boxShadow: "0 15px 35px rgba(102, 126, 234, 0.4)",
+      transition: "all 0.3s ease",
+      boxShadow: "0 8px 24px rgba(249,115,22,0.35)",
       position: "relative",
       overflow: "hidden",
     },
@@ -316,25 +317,27 @@ const About = () => {
       maxWidth: "500px",
       padding: "45px",
       borderRadius: "25px",
-      background: "linear-gradient(135deg, #1e3c72, #2a5298)",
-      boxShadow: "0 25px 70px rgba(0,0,0,0.6)",
-      color: "#fff",
+      background: "#ffffff",
+      boxShadow: "0 25px 70px rgba(249,115,22,0.20)",
+      color: "#1C1917",
       position: "relative",
       animation: "popup 0.3s ease",
       textAlign: "center",
+      border: "1px solid #FFEDD5",
     },
 
     input: {
       width: "100%",
       padding: "14px",
-      marginBottom: "20px",
+      marginBottom: "16px",
       borderRadius: "12px",
-      border: "2px solid rgba(255,255,255,0.3)",
+      border: "1.5px solid #E7E5E4",
       outline: "none",
       fontSize: "1rem",
-      background: "rgba(255,255,255,0.1)",
-      color: "#fff",
-      transition: "all 0.3s ease",
+      background: "#ffffff",
+      color: "#1C1917",
+      transition: "border-color 0.3s ease",
+      boxSizing: "border-box",
     },
 
     submitBtn: {
@@ -342,13 +345,13 @@ const About = () => {
       padding: "14px",
       borderRadius: "50px",
       border: "none",
-      background: "linear-gradient(90deg, #00f2fe, #4facfe)",
+      background: "linear-gradient(90deg, #F97316, #EA580C)",
       color: "#fff",
       fontWeight: "700",
       fontSize: "1rem",
       cursor: "pointer",
       transition: "all 0.3s ease",
-      boxShadow: "0 10px 30px rgba(0,0,0,0.4)",
+      boxShadow: "0 8px 24px rgba(249,115,22,0.35)",
     },
 
     closeBtn: {
@@ -357,7 +360,7 @@ const About = () => {
       right: "25px",
       cursor: "pointer",
       fontSize: "1.3rem",
-      color: "#fff",
+      color: "#A8A29E",
       transition: "0.3s",
     },
   };
@@ -491,11 +494,11 @@ const About = () => {
             <div
               style={styles.closeBtn}
               onClick={() => setShowForm(false)}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.color = "#ff5e62")
+            onMouseEnter={(e) =>
+                (e.currentTarget.style.color = "#F97316")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.color = "#fff")
+                (e.currentTarget.style.color = "#A8A29E")
               }
             >
               ✖
@@ -506,10 +509,7 @@ const About = () => {
                 marginBottom: "25px",
                 fontSize: "2rem",
                 fontWeight: "800",
-                background:
-                  "linear-gradient(90deg, #00f2fe, #4facfe)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
+            color: "#F97316",
               }}
             >
               Join FoodLink
@@ -597,28 +597,26 @@ const About = () => {
           }
 
           .stat-card:hover {
-            box-shadow: 0 18px 40px rgba(120, 180, 255, 0.18) !important;
+            box-shadow: 0 18px 40px rgba(249,115,22,0.15) !important;
             transform: translateY(-8px) scale(1.04) !important;
             transition: box-shadow 0.3s, transform 0.3s;
           }
           .feature-card:hover {
-            background: linear-gradient(135deg, #f5f7fa 0%, #b7f8db 100%) !important;
-            box-shadow: 0 25px 60px rgba(120, 180, 255, 0.18) !important;
-            color: #222 !important;
+            background: #FFEDD5 !important;
+            box-shadow: 0 25px 60px rgba(249,115,22,0.15) !important;
             transform: translateY(-10px) scale(1.04) !important;
-            transition: box-shadow 0.3s, transform 0.3s, background 0.3s, color 0.3s;
+            transition: box-shadow 0.3s, transform 0.3s, background 0.3s;
           }
           .impact-box:hover {
-            box-shadow: 0 30px 80px rgba(120, 180, 255, 0.22) !important;
+            box-shadow: 0 30px 80px rgba(249,115,22,0.18) !important;
             transform: scale(1.03) !important;
             transition: box-shadow 0.3s, transform 0.3s;
           }
           .about-btn:hover {
-            background: linear-gradient(135deg, #667eea 0%, #89f7fe 100%) !important;
-            color: #222 !important;
-            transform: translateY(-4px) scale(1.07) !important;
-            box-shadow: 0 25px 60px rgba(120, 180, 255, 0.22) !important;
-            transition: box-shadow 0.3s, transform 0.3s, background 0.3s, color 0.3s;
+            background: linear-gradient(90deg, #EA580C, #C2410C) !important;
+            transform: translateY(-4px) scale(1.05) !important;
+            box-shadow: 0 20px 50px rgba(249,115,22,0.45) !important;
+            transition: box-shadow 0.3s, transform 0.3s, background 0.3s;
           }
 
           @keyframes popup {

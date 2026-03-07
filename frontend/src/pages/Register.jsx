@@ -549,98 +549,119 @@ const Register = () => {
       left: 0,
       width: "100vw",
       height: "100vh",
-      backgroundImage:
-        "url('https://img.freepik.com/premium-photo/colorful-flower-petals-scattered-turquoise-background-creating-vibrant-artistic-composition_923559-32212.jpg?semt=ais_hybrid&w=740&q=80')",
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat",
+      background: "linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 50%, #FED7AA 100%)",
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
       fontFamily: "Poppins, sans-serif",
       overflow: "hidden",
+      overflowY: "auto",
+      padding: "20px 0",
     },
     overlay: {
-      position: "absolute",
-      top: 0,
-      left: 0,
-      width: "100%",
-      height: "100%",
-      backgroundColor: "rgba(0, 0, 0, 0.5)",
-      zIndex: 1,
+      display: "none",
     },
     card: {
       position: "relative",
-      background: "rgba(87, 87, 87, 0.2)",
-      backdropFilter: "blur(15px)",
-      padding: "50px 40px",
-      borderRadius: "20px",
-      boxShadow: "0 20px 50px rgba(86, 86, 86, 0.3)",
-      width: "380px",
+      background: "#ffffff",
+      padding: "44px 40px",
+      borderRadius: "24px",
+      boxShadow: "0 20px 60px rgba(249,115,22,0.15), 0 4px 20px rgba(0,0,0,0.08)",
+      width: "420px",
+      maxWidth: "90vw",
       textAlign: "center",
-      zIndex: 2,
-      color: "white",
-      animation: "fadeInCard 1s ease",
+      border: "1px solid #FFEDD5",
+    },
+    brandName: {
+      fontSize: "1.5rem",
+      fontWeight: "800",
+      color: "#F97316",
+      marginBottom: "6px",
+      display: "block",
     },
     title: {
-      fontSize: "2rem",
+      fontSize: "1.5rem",
       fontWeight: "700",
-      marginBottom: "30px",
-      color: "white",
+      marginBottom: "6px",
+      color: "#1C1917",
+    },
+    subtitle: {
+      fontSize: "0.9rem",
+      color: "#78716C",
+      marginBottom: "24px",
+    },
+    inputLabel: {
+      display: "block",
+      textAlign: "left",
+      fontSize: "0.85rem",
+      fontWeight: "600",
+      color: "#57534E",
+      marginBottom: "6px",
+      marginTop: "14px",
     },
     input: {
       width: "100%",
-      padding: "15px",
-      margin: "12px 0",
-      borderRadius: "12px",
-      border: "1px solid rgba(238, 235, 235, 0.3)",
+      padding: "12px 16px",
+      borderRadius: "10px",
+      border: "1.5px solid #E7E5E4",
       outline: "none",
       fontSize: "1rem",
-      backgroundColor: "rgba(228, 220, 220, 0.59)",
-      color: "white",
-      boxShadow: "inset 0 2px 5px rgba(0, 0, 0, 0.2)",
+      backgroundColor: "#ffffff",
+      color: "#1C1917",
+      transition: "border-color 0.2s",
+      boxSizing: "border-box",
     },
     roleContainer: {
       display: "flex",
       justifyContent: "center",
-      gap: "15px",
-      marginTop: "15px",
-      marginBottom: "25px",
+      gap: "12px",
+      marginTop: "16px",
+      marginBottom: "20px",
     },
     roleButton: (active) => ({
       flex: 1,
-      padding: "12px 0",
+      padding: "11px 0",
       borderRadius: "10px",
-      border: "2px solid #22c55e",
+      border: "2px solid #F97316",
       background: active
-        ? "linear-gradient(135deg, #22c55e, #16a34a)"
+        ? "linear-gradient(90deg, #F97316, #EA580C)"
         : "transparent",
-      color: active ? "white" : "#22c55e",
-      fontWeight: "600",
+      color: active ? "white" : "#F97316",
+      fontWeight: "700",
       cursor: "pointer",
-      transition: "all 0.3s ease",
+      transition: "all 0.2s ease",
+      fontSize: "0.95rem",
     }),
+    roleLabel: {
+      display: "block",
+      textAlign: "left",
+      fontSize: "0.85rem",
+      fontWeight: "600",
+      color: "#57534E",
+      marginBottom: "10px",
+      marginTop: "14px",
+    },
     button: {
       width: "100%",
-      padding: "15px",
-      background: "linear-gradient(135deg, #22c55e, #16a34a)",
+      padding: "14px",
+      background: "linear-gradient(90deg, #F97316, #EA580C)",
       color: "white",
       border: "none",
       borderRadius: "12px",
       cursor: "pointer",
-      marginTop: "10px",
+      marginTop: "8px",
       fontSize: "1rem",
-      fontWeight: "600",
-      boxShadow: "0 3px 8px rgba(0,0,0,0.3)",
-      transition: "transform 0.2s ease",
+      fontWeight: "700",
+      boxShadow: "0 4px 14px rgba(249,115,22,0.35)",
+      transition: "all 0.2s ease",
     },
     linkText: {
       marginTop: "20px",
-      fontSize: "0.95rem",
-      color: "white",
+      fontSize: "0.9rem",
+      color: "#78716C",
     },
     loginLink: {
-      color: "#16a34a",
+      color: "#F97316",
       textDecoration: "none",
       fontWeight: "600",
     },
@@ -648,58 +669,76 @@ const Register = () => {
 
   return (
     <div style={styles.container}>
-      <div style={styles.overlay}></div>
       <form style={styles.card} onSubmit={handleSubmit}>
-        <h2 style={styles.title}>Create Your FoodLink Account</h2>
+        <span style={styles.brandName}>FoodLink</span>
+        <h2 style={styles.title}>Create Your Account</h2>
+        <p style={styles.subtitle}>Join thousands making a difference</p>
 
+        <label style={styles.inputLabel}>Full Name</label>
         <input
           type="text"
           name="fullName"
-          placeholder="Full Name"
+          placeholder="Your full name"
           style={styles.input}
           value={formData.fullName}
           onChange={handleChange}
+          onFocus={(e) => e.target.style.borderColor = "#F97316"}
+          onBlur={(e) => e.target.style.borderColor = "#E7E5E4"}
           required
         />
+
+        <label style={styles.inputLabel}>Email Address</label>
         <input
           type="email"
           name="email"
-          placeholder="Email"
+          placeholder="you@example.com"
           style={styles.input}
           value={formData.email}
           onChange={handleChange}
+          onFocus={(e) => e.target.style.borderColor = "#F97316"}
+          onBlur={(e) => e.target.style.borderColor = "#E7E5E4"}
           required
         />
+
+        <label style={styles.inputLabel}>Password</label>
         <input
           type="password"
           name="password"
-          placeholder="Password"
+          placeholder="Create a strong password"
           style={styles.input}
           value={formData.password}
           onChange={handleChange}
+          onFocus={(e) => e.target.style.borderColor = "#F97316"}
+          onBlur={(e) => e.target.style.borderColor = "#E7E5E4"}
           required
         />
 
         {/* Role selection buttons */}
+        <label style={styles.roleLabel}>I want to</label>
         <div style={styles.roleContainer}>
           <button
             type="button"
             onClick={() => handleRoleSelect("donor")}
             style={styles.roleButton(formData.role === "donor")}
           >
-            Donor
+            🍱 Donate Food
           </button>
           <button
             type="button"
             onClick={() => handleRoleSelect("receiver")}
             style={styles.roleButton(formData.role === "receiver")}
           >
-            Receiver
+            🤲 Receive Food
           </button>
         </div>
 
-        <button type="submit" style={styles.button}>
-          Register
+        <button
+          type="submit"
+          style={styles.button}
+          onMouseEnter={(e) => e.target.style.boxShadow = "0 6px 20px rgba(249,115,22,0.50)"}
+          onMouseLeave={(e) => e.target.style.boxShadow = "0 4px 14px rgba(249,115,22,0.35)"}
+        >
+          Create Account
         </button>
 
         <p style={styles.linkText}>
@@ -709,16 +748,6 @@ const Register = () => {
           </Link>
         </p>
       </form>
-
-      <style>{`
-        @keyframes fadeInCard {
-          from { opacity: 0; transform: translateY(-20px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        button:hover {
-          transform: scale(1.05);
-        }
-      `}</style>
     </div>
   );
 };

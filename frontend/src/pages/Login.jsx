@@ -316,11 +316,7 @@ const Login = () => {
       left: 0,
       width: "100vw",
       height: "100vh",
-      backgroundImage:
-        'url("https://img.freepik.com/free-photo/top-view-trash-cooking-concept_23-2149056487.jpg")',
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat",
+      background: "linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 50%, #FED7AA 100%)",
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
@@ -328,68 +324,84 @@ const Login = () => {
       overflow: "hidden",
     },
     overlay: {
-      position: "absolute",
-      top: 0,
-      left: 0,
-      width: "100%",
-      height: "100%",
-      backgroundColor: "rgba(0,0,0,0.5)",
-      zIndex: 1,
+      display: "none",
     },
     card: {
       position: "relative",
-      background: "rgba(145, 142, 142, 0.2)",
-      backdropFilter: "blur(15px)",
+      background: "#ffffff",
       padding: "50px 40px",
-      borderRadius: "20px",
-      boxShadow: "0 20px 50px rgba(0, 0, 0, 0.3)",
-      width: "380px",
+      borderRadius: "24px",
+      boxShadow: "0 20px 60px rgba(249,115,22,0.15), 0 4px 20px rgba(0,0,0,0.08)",
+      width: "400px",
+      maxWidth: "90vw",
       textAlign: "center",
-      zIndex: 2,
-      color: "#000000ff",
+      border: "1px solid #FFEDD5",
+    },
+    brandName: {
+      fontSize: "1.6rem",
+      fontWeight: "800",
+      color: "#F97316",
+      marginBottom: "8px",
+      display: "block",
     },
     title: {
-      fontSize: "2rem",
+      fontSize: "1.7rem",
       fontWeight: "700",
-      marginBottom: "30px",
-      color: "#1a1919ff",
+      marginBottom: "8px",
+      color: "#1C1917",
+    },
+    subtitle: {
+      fontSize: "0.95rem",
+      color: "#78716C",
+      marginBottom: "28px",
+    },
+    inputLabel: {
+      display: "block",
+      textAlign: "left",
+      fontSize: "0.85rem",
+      fontWeight: "600",
+      color: "#57534E",
+      marginBottom: "6px",
+      marginTop: "16px",
     },
     input: {
       width: "100%",
-      padding: "15px",
-      margin: "12px 0",
-      borderRadius: "12px",
-      border: "1px solid rgba(11, 7, 7, 0.5)",
+      padding: "12px 16px",
+      borderRadius: "10px",
+      border: "1.5px solid #E7E5E4",
       outline: "none",
       fontSize: "1rem",
-      backgroundColor: "rgba(10, 10, 10, 0.1)",
-      color: "#080808ff",
-      boxShadow: "inset 0 2px 5px rgba(0,0,0,0.2)",
+      backgroundColor: "#ffffff",
+      color: "#1C1917",
+      transition: "border-color 0.2s",
+      boxSizing: "border-box",
     },
     button: {
       width: "100%",
-      padding: "15px",
-      background: "linear-gradient(135deg, #22c55e, #16a34a)",
+      padding: "14px",
+      background: "linear-gradient(90deg, #F97316, #EA580C)",
       color: "white",
       border: "none",
       borderRadius: "12px",
       cursor: "pointer",
-      marginTop: "20px",
+      marginTop: "24px",
       fontSize: "1rem",
-      fontWeight: "600",
+      fontWeight: "700",
+      boxShadow: "0 4px 14px rgba(249,115,22,0.35)",
+      transition: "all 0.2s",
     },
     linkText: {
       marginTop: "20px",
-      fontSize: "0.95rem",
-      color: "#f6eeeeff",
+      fontSize: "0.9rem",
+      color: "#78716C",
     },
     registerLink: {
-      color: "#0c0c0cff",
+      color: "#F97316",
       textDecoration: "none",
-      fontWeight: "500",
+      fontWeight: "600",
     },
     error: {
-      color: "red",
+      color: "#EF4444",
       marginTop: "10px",
       fontSize: "0.9rem",
     },
@@ -430,32 +442,45 @@ const Login = () => {
 
   return (
     <div style={styles.container}>
-      <div style={styles.overlay}></div>
       <div style={styles.card}>
+        <span style={styles.brandName}>FoodLink</span>
         <h2 style={styles.title}>Welcome Back!</h2>
+        <p style={styles.subtitle}>Sign in to your account to continue</p>
         <form onSubmit={handleLogin}>
+          <label style={styles.inputLabel}>Email Address</label>
           <input
             type="email"
-            placeholder="Email"
+            placeholder="you@example.com"
             style={styles.input}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            onFocus={(e) => e.target.style.borderColor = "#F97316"}
+            onBlur={(e) => e.target.style.borderColor = "#E7E5E4"}
             required
           />
+          <label style={styles.inputLabel}>Password</label>
           <input
             type="password"
-            placeholder="Password"
+            placeholder="Enter your password"
             style={styles.input}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
+            onFocus={(e) => e.target.style.borderColor = "#F97316"}
+            onBlur={(e) => e.target.style.borderColor = "#E7E5E4"}
             required
           />
-          <button style={styles.button} type="submit" disabled={loading}>
+          <button
+            style={styles.button}
+            type="submit"
+            disabled={loading}
+            onMouseEnter={(e) => e.target.style.boxShadow = "0 6px 20px rgba(249,115,22,0.50)"}
+            onMouseLeave={(e) => e.target.style.boxShadow = "0 4px 14px rgba(249,115,22,0.35)"}
+          >
             {loading ? "Logging in..." : "Login"}
           </button>
         </form>
         <p style={styles.linkText}>
-          Don’t have an account?{" "}
+          Don't have an account?{" "}
           <Link to="/register" style={styles.registerLink}>
             Register
           </Link>

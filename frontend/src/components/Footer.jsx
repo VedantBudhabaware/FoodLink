@@ -5,9 +5,10 @@ import { FaInstagram, FaLinkedin, FaTwitter, FaEnvelope } from "react-icons/fa";
 const Footer = () => {
   const styles = {
     footer: {
-      backgroundColor: "#0f0f0f",
-      color: "white",
+      backgroundColor: "#FFF7ED",
+      color: "#1C1917",
       padding: "80px 20px 40px",
+      borderTop: "1px solid #FFEDD5",
     },
 
     container: {
@@ -22,13 +23,11 @@ const Footer = () => {
       fontSize: "1.6rem",
       fontWeight: "800",
       marginBottom: "15px",
-      background: "linear-gradient(90deg, #43e97b, #38f9d7)",
-      WebkitBackgroundClip: "text",
-      WebkitTextFillColor: "transparent",
+      color: "#F97316",
     },
 
     tagline: {
-      color: "rgba(255,255,255,0.7)",
+      color: "#78716C",
       lineHeight: "1.6",
       fontSize: "0.95rem",
     },
@@ -37,19 +36,21 @@ const Footer = () => {
       fontSize: "1.1rem",
       fontWeight: "700",
       marginBottom: "20px",
+      color: "#1C1917",
     },
 
     link: {
       display: "block",
-      color: "rgba(255,255,255,0.7)",
+      color: "#78716C",
       textDecoration: "none",
       marginBottom: "10px",
       fontSize: "0.95rem",
+      transition: "color 0.2s",
     },
 
     contactItem: {
       marginBottom: "10px",
-      color: "rgba(255,255,255,0.7)",
+      color: "#78716C",
       fontSize: "0.95rem",
       display: "flex",
       alignItems: "center",
@@ -66,7 +67,8 @@ const Footer = () => {
       width: "38px",
       height: "38px",
       borderRadius: "50%",
-      backgroundColor: "#1c1c1c",
+      backgroundColor: "#FFEDD5",
+      color: "#EA580C",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -75,12 +77,12 @@ const Footer = () => {
     },
 
     bottomBar: {
-      borderTop: "1px solid rgba(255,255,255,0.1)",
+      borderTop: "1px solid #FFEDD5",
       marginTop: "50px",
       paddingTop: "20px",
       textAlign: "center",
       fontSize: "0.85rem",
-      color: "rgba(255,255,255,0.5)",
+      color: "#A8A29E",
     },
   };
 

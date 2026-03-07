@@ -43,72 +43,73 @@ const Navbar = () => {
       display: "flex",
       justifyContent: "space-between",
       alignItems: "center",
-      backgroundColor: "#1e293b",
-      padding: isMobile ? "12px 20px" : "12px 80px",
+      backgroundColor: "#ffffff",
+      padding: isMobile ? "12px 20px" : "12px 60px",
       position: "fixed",
       top: 0,
       left: 0,
       right: 0,
       zIndex: 1000,
-      boxShadow: "0 2px 5px rgba(0,0,0,0.1)",
+      boxShadow: "0 1px 0 #E7E5E4, 0 4px 16px rgba(0,0,0,0.06)",
+      borderBottom: "1px solid #FFEDD5",
     },
 
     logo: {
-      color: "#22c55e",
+      color: "#F97316",
       fontSize: isMobile ? "1.5rem" : "1.8rem",
-      fontWeight: "700",
+      fontWeight: "800",
       textDecoration: "none",
       fontFamily: "Poppins, sans-serif",
+      letterSpacing: "-0.02em",
     },
 
     navLinks: {
       display: isMobile ? "none" : "flex",
       alignItems: "center",
-      gap: "35px",
+      gap: "28px",
     },
 
     filterContainer: {
       display: isMobile ? "none" : "flex",
       alignItems: "center",
-      background: "linear-gradient(90deg, #22c55e 0%, #16a34a 100%)",
+      background: "linear-gradient(90deg, #F97316 0%, #EA580C 100%)",
       borderRadius: "28px",
-      padding: "7px 24px 7px 18px",
-      marginLeft: "36px",
-      boxShadow: "0 2px 12px 0 rgba(34,197,94,0.10)",
-      gap: "14px",
-      transition: "box-shadow 0.2s, background 0.2s",
-      minWidth: "220px",
+      padding: "7px 20px 7px 16px",
+      marginLeft: "20px",
+      boxShadow: "0 2px 12px 0 rgba(249,115,22,0.20)",
+      gap: "12px",
+      transition: "box-shadow 0.2s",
+      minWidth: "200px",
       position: "relative",
     },
     filterLabel: {
       color: "#fff",
       fontWeight: 700,
-      fontSize: "1.08rem",
-      marginRight: "10px",
+      fontSize: "0.95rem",
+      marginRight: "6px",
       fontFamily: "Poppins, sans-serif",
-      letterSpacing: "0.5px",
-      textShadow: "0 1px 2px rgba(0,0,0,0.08)",
+      letterSpacing: "0.3px",
       display: "flex",
       alignItems: "center",
-      gap: "6px",
+      gap: "5px",
     },
     filterSelect: {
       background: "#fff",
-      color: "#16a34a",
+      color: "#EA580C",
       border: "none",
       borderRadius: "16px",
-      padding: "7px 36px 7px 14px",
-      fontSize: "1rem",
+      padding: "6px 32px 6px 12px",
+      fontSize: "0.9rem",
       fontFamily: "Poppins, sans-serif",
       outline: "none",
       cursor: "pointer",
-      boxShadow: "0 1px 4px rgba(34,197,94,0.08)",
+      boxShadow: "0 1px 4px rgba(249,115,22,0.10)",
       appearance: "none",
       WebkitAppearance: "none",
       MozAppearance: "none",
       position: "relative",
       fontWeight: 600,
-      transition: "box-shadow 0.2s, color 0.2s",
+      transition: "box-shadow 0.2s",
     },
     filterSelectWrapper: {
       position: "relative",
@@ -117,26 +118,53 @@ const Navbar = () => {
     },
     filterArrow: {
       position: "absolute",
-      right: "14px",
+      right: "12px",
       top: "50%",
       transform: "translateY(-50%)",
       pointerEvents: "none",
-      color: "#16a34a",
-      fontSize: "1.1rem",
+      color: "#EA580C",
+      fontSize: "0.9rem",
       opacity: 0.8,
     },
 
     link: {
-      color: "white",
+      color: "#44403C",
       textDecoration: "none",
-      fontSize: "1rem",
+      fontSize: "0.95rem",
       fontWeight: "500",
       fontFamily: "Poppins, sans-serif",
-      transition: "color 0.3s ease",
+      transition: "color 0.2s ease",
     },
 
     linkHover: {
-      color: "#22c55e",
+      color: "#F97316",
+    },
+
+    loginBtn: {
+      color: "#F97316",
+      textDecoration: "none",
+      fontSize: "0.95rem",
+      fontWeight: "600",
+      fontFamily: "Poppins, sans-serif",
+      border: "2px solid #F97316",
+      borderRadius: "8px",
+      padding: "6px 18px",
+      transition: "all 0.2s ease",
+      background: "transparent",
+    },
+
+    registerBtn: {
+      color: "#ffffff",
+      textDecoration: "none",
+      fontSize: "0.95rem",
+      fontWeight: "600",
+      fontFamily: "Poppins, sans-serif",
+      border: "2px solid #F97316",
+      borderRadius: "8px",
+      padding: "6px 18px",
+      transition: "all 0.2s ease",
+      background: "linear-gradient(90deg, #F97316, #EA580C)",
+      boxShadow: "0 2px 8px rgba(249,115,22,0.25)",
     },
 
     // Hamburger Button
@@ -156,7 +184,7 @@ const Navbar = () => {
     hamburgerLine: {
       width: "25px",
       height: "3px",
-      backgroundColor: "white",
+      backgroundColor: "#F97316",
       margin: "2px 0",
       borderRadius: "2px",
       transition: "all 0.3s ease",
@@ -166,27 +194,27 @@ const Navbar = () => {
     mobileMenu: {
       display: menuOpen && isMobile ? "flex" : "none",
       flexDirection: "column",
-      backgroundColor: "#1e293b",
+      backgroundColor: "#ffffff",
       padding: "20px",
       position: "fixed",
       top: "64px",
       left: 0,
       right: 0,
-      gap: "20px",
-      borderTop: "1px solid #334155",
-      boxShadow: "0 4px 6px rgba(0,0,0,0.1)",
+      gap: "4px",
+      borderTop: "1px solid #FFEDD5",
+      boxShadow: "0 8px 24px rgba(249,115,22,0.12)",
       zIndex: 999,
     },
 
     mobileLink: {
-      color: "white",
+      color: "#44403C",
       textDecoration: "none",
-      fontSize: "1.1rem",
+      fontSize: "1rem",
       fontWeight: "500",
       fontFamily: "Poppins, sans-serif",
-      padding: "10px 0",
-      borderBottom: "1px solid #334155",
-      transition: "color 0.3s ease",
+      padding: "12px 8px",
+      borderBottom: "1px solid #FFEDD5",
+      transition: "color 0.2s ease",
     },
   };
 
@@ -208,17 +236,8 @@ const Navbar = () => {
           <Link to="/features" style={styles.link} onMouseEnter={(e) => e.target.style.color = styles.linkHover.color} onMouseLeave={(e) => e.target.style.color = styles.link.color}>
             Features
           </Link>
-           <Link to="/terms-of-service" style={styles.mobileLink} onClick={handleLinkClick}>
-          Terms of Service
-        </Link>
           <Link to="/contact" style={styles.link} onMouseEnter={(e) => e.target.style.color = styles.linkHover.color} onMouseLeave={(e) => e.target.style.color = styles.link.color}>
             Contact
-          </Link>
-          <Link to="/login" style={styles.link} onMouseEnter={(e) => e.target.style.color = styles.linkHover.color} onMouseLeave={(e) => e.target.style.color = styles.link.color}>
-            Login
-          </Link>
-          <Link to="/register" style={styles.link} onMouseEnter={(e) => e.target.style.color = styles.linkHover.color} onMouseLeave={(e) => e.target.style.color = styles.link.color}>
-            Register
           </Link>
           <Link to="/dashboard" style={styles.link} onMouseEnter={(e) => e.target.style.color = styles.linkHover.color} onMouseLeave={(e) => e.target.style.color = styles.link.color}>
             Dashboard
@@ -234,9 +253,9 @@ const Navbar = () => {
                 value={selectedCategory}
                 onChange={e => setSelectedCategory(e.target.value)}
                 aria-label="Filter food category"
-                onFocus={e => e.target.style.boxShadow = '0 0 0 2px #16a34a44'}
+                onFocus={e => e.target.style.boxShadow = '0 0 0 2px rgba(249,115,22,0.3)'}
                 onBlur={e => e.target.style.boxShadow = styles.filterSelect.boxShadow}
-                onMouseOver={e => e.target.style.color = '#22c55e'}
+                onMouseOver={e => e.target.style.color = '#EA580C'}
                 onMouseOut={e => e.target.style.color = styles.filterSelect.color}
               >
                 <option value="">All</option>
@@ -247,6 +266,12 @@ const Navbar = () => {
               <span style={styles.filterArrow}>▼</span>
             </div>
           </div>
+          <Link to="/login" style={styles.loginBtn}>
+            Login
+          </Link>
+          <Link to="/register" style={styles.registerBtn}>
+            Register
+          </Link>
         </div>
 
         {/* HAMBURGER BUTTON */}
@@ -301,12 +326,12 @@ const Navbar = () => {
           display: "flex",
           flexDirection: "column",
           alignItems: "flex-start",
-          background: "linear-gradient(90deg, #22c55e 0%, #16a34a 100%)",
+        background: "linear-gradient(90deg, #F97316 0%, #EA580C 100%)",
           borderRadius: "18px",
           padding: "12px 16px 14px 16px",
           marginTop: "10px",
           width: "100%",
-          boxShadow: "0 2px 10px 0 rgba(34,197,94,0.10)",
+          boxShadow: "0 2px 10px 0 rgba(249,115,22,0.15)",
         }}>
           <span style={{ color: "#fff", fontWeight: 700, fontSize: "1.05rem", marginBottom: 7, fontFamily: "Poppins, sans-serif", letterSpacing: "0.5px", display: "flex", alignItems: "center", gap: 6 }}>
             <span role="img" aria-label="Category">🍽️</span> Category
@@ -315,7 +340,7 @@ const Navbar = () => {
             <select
               style={{
                 background: "#fff",
-                color: "#16a34a",
+                color: "#EA580C",
                 border: "none",
                 borderRadius: "12px",
                 padding: "7px 36px 7px 12px",
@@ -324,7 +349,7 @@ const Navbar = () => {
                 outline: "none",
                 width: "100%",
                 fontWeight: 600,
-                boxShadow: "0 1px 4px rgba(34,197,94,0.08)",
+                boxShadow: "0 1px 4px rgba(249,115,22,0.10)",
                 appearance: "none",
                 WebkitAppearance: "none",
                 MozAppearance: "none",
@@ -333,10 +358,10 @@ const Navbar = () => {
               value={selectedCategory}
               onChange={e => setSelectedCategory(e.target.value)}
               aria-label="Filter food category"
-              onFocus={e => e.target.style.boxShadow = '0 0 0 2px #16a34a44'}
-              onBlur={e => e.target.style.boxShadow = '0 1px 4px rgba(34,197,94,0.08)'}
-              onMouseOver={e => e.target.style.color = '#22c55e'}
-              onMouseOut={e => e.target.style.color = '#16a34a'}
+              onFocus={e => e.target.style.boxShadow = '0 0 0 2px rgba(249,115,22,0.3)'}
+              onBlur={e => e.target.style.boxShadow = '0 1px 4px rgba(249,115,22,0.10)'}
+              onMouseOver={e => e.target.style.color = '#EA580C'}
+              onMouseOut={e => e.target.style.color = '#EA580C'}
             >
               <option value="">All</option>
               {FOOD_CATEGORIES.map(cat => (

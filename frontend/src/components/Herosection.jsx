@@ -1,12 +1,9 @@
-
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 
 const HeroSection = () => {
   const navigate = useNavigate();
-  const foodImage =
-    "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80";
 
   const howItWorksSteps = [
     {
@@ -14,21 +11,21 @@ const HeroSection = () => {
       title: "List Surplus Food",
       desc: "Donors — restaurants, events, or individuals — post available surplus food with photos, quantity, and pickup details.",
       icon: "🍱",
-      color: "#22c55e",
+      color: "#F97316",
     },
     {
       step: "02",
       title: "Get Matched",
       desc: "FoodLink instantly connects donors with nearby receivers — NGOs, shelters, or families in need — based on location.",
       icon: "🔗",
-      color: "#3b82f6",
+      color: "#EA580C",
     },
     {
       step: "03",
       title: "Pick Up & Deliver",
       desc: "Receivers confirm the request and arrange pickup. Food reaches people who need it — no waste, no delay.",
       icon: "🚚",
-      color: "#f59e0b",
+      color: "#FB923C",
     },
   ];
 
@@ -81,7 +78,7 @@ const HeroSection = () => {
       fontFamily: "Poppins, sans-serif",
       width: "100%",
       minHeight: "100vh",
-      background: "linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%)",
+      background: "#ffffff",
       overflowX: "hidden",
     },
 
@@ -93,10 +90,10 @@ const HeroSection = () => {
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
-      background: "linear-gradient(135deg, #a5b4fc 0%, #f0abfc 100%)",
+      background: "linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 50%, #FFF7ED 100%)",
       overflow: "hidden",
       boxSizing: "border-box",
-      padding: "60px 20px",
+      padding: "80px 20px 60px",
     },
     heroContentWrapper: {
       display: "flex",
@@ -105,15 +102,15 @@ const HeroSection = () => {
       flexWrap: "wrap",
       width: "100%",
       maxWidth: "1200px",
-      padding: "0 50px",
+      padding: "0 40px",
       boxSizing: "border-box",
       gap: "40px",
     },
     badge: {
       display: "inline-block",
-      background: "rgba(99,102,241,0.15)",
-      color: "#6366f1",
-      border: "1px solid rgba(99,102,241,0.4)",
+      background: "rgba(249,115,22,0.10)",
+      color: "#EA580C",
+      border: "1px solid rgba(249,115,22,0.30)",
       borderRadius: "50px",
       padding: "6px 18px",
       fontSize: "0.85rem",
@@ -124,15 +121,15 @@ const HeroSection = () => {
     content: { flex: 1, minWidth: "300px" },
     heading: {
       fontSize: "3.2rem",
-      color: "#312e81",
+      color: "#1C1917",
       fontWeight: "800",
       marginBottom: "20px",
       lineHeight: "1.2",
       letterSpacing: "-0.02em",
     },
-    headingAccent: { color: "#f472b6" },
+    headingAccent: { color: "#F97316" },
     paragraph: {
-      color: "#6b7280",
+      color: "#57534E",
       fontSize: "1.15rem",
       lineHeight: "1.7",
       marginBottom: "36px",
@@ -140,7 +137,7 @@ const HeroSection = () => {
     },
     buttons: { display: "flex", gap: "16px", flexWrap: "wrap", alignItems: "center" },
     primaryBtn: {
-      background: "linear-gradient(90deg, #6366f1 0%, #f472b6 100%)",
+      background: "linear-gradient(90deg, #F97316 0%, #EA580C 100%)",
       color: "white",
       border: "none",
       padding: "14px 32px",
@@ -149,12 +146,12 @@ const HeroSection = () => {
       fontWeight: "700",
       cursor: "pointer",
       transition: "all 0.3s ease",
-      boxShadow: "0 6px 20px rgba(99,102,241,0.25)",
+      boxShadow: "0 6px 20px rgba(249,115,22,0.30)",
     },
     secondaryBtn: {
       backgroundColor: "white",
-      border: "2px solid #f472b6",
-      color: "#f472b6",
+      border: "2px solid #F97316",
+      color: "#F97316",
       padding: "12px 28px",
       borderRadius: "12px",
       fontSize: "1rem",
@@ -170,39 +167,40 @@ const HeroSection = () => {
       minWidth: "300px",
     },
     image: {
-      width: "420px",
+      width: "450px",
       maxWidth: "100%",
       borderRadius: "32px",
-      boxShadow: "0 20px 60px rgba(244,114,182,0.18)",
+      boxShadow: "0 20px 60px rgba(249,115,22,0.18)",
       border: "6px solid #fff",
     },
 
     // ── How It Works ──
     sectionContainer: {
       padding: "90px 40px",
-      background: "linear-gradient(135deg, #f0abfc 0%, #a5b4fc 100%)",
+      background: "#ffffff",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
+      borderTop: "1px solid #FFEDD5",
     },
     sectionTag: {
       fontSize: "0.8rem",
       fontWeight: "700",
       letterSpacing: "0.12em",
-      color: "#22c55e",
+      color: "#F97316",
       textTransform: "uppercase",
       marginBottom: "10px",
     },
     sectionTitle: {
       fontSize: "2.4rem",
       fontWeight: "800",
-      color: "#1e293b",
+      color: "#1C1917",
       textAlign: "center",
       marginBottom: "16px",
     },
     sectionSubtitle: {
       fontSize: "1.05rem",
-      color: "#64748b",
+      color: "#78716C",
       textAlign: "center",
       maxWidth: "560px",
       lineHeight: "1.7",
@@ -219,8 +217,11 @@ const HeroSection = () => {
       background: "white",
       borderRadius: "24px",
       padding: "36px 28px",
-      boxShadow: `0 4px 24px ${color}33`,
+      boxShadow: `0 4px 24px rgba(249,115,22,0.10)`,
       borderTop: `4px solid ${color}`,
+      border: "1px solid #FFEDD5",
+      borderTopWidth: "4px",
+      borderTopColor: color,
       transition: "transform 0.25s ease, box-shadow 0.25s ease",
     }),
     stepNumber: (color) => ({
@@ -231,13 +232,13 @@ const HeroSection = () => {
       marginBottom: "14px",
     }),
     stepIcon: { fontSize: "2.8rem", marginBottom: "16px" },
-    stepTitle: { fontSize: "1.2rem", fontWeight: "700", color: "#1e293b", marginBottom: "10px" },
-    stepDesc: { fontSize: "0.95rem", color: "#64748b", lineHeight: "1.65" },
+    stepTitle: { fontSize: "1.2rem", fontWeight: "700", color: "#1C1917", marginBottom: "10px" },
+    stepDesc: { fontSize: "0.95rem", color: "#78716C", lineHeight: "1.65" },
 
     // ── Impact Cards ──
     impactSection: {
       padding: "90px 40px",
-      background: "linear-gradient(135deg, #a5b4fc 0%, #f0abfc 100%)",
+      background: "#FFF7ED",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
@@ -256,19 +257,21 @@ const HeroSection = () => {
       textAlign: "center",
       transition: "transform 0.25s ease, box-shadow 0.25s ease",
       cursor: "pointer",
-      boxShadow: "0 4px 20px #a5b4fc33",
+      boxShadow: "0 4px 20px rgba(249,115,22,0.08)",
+      border: "1px solid #FFEDD5",
     },
     impactIcon: { fontSize: "2.5rem", marginBottom: "16px" },
-    impactTitle: { fontSize: "1.1rem", fontWeight: "700", color: "#1e293b", marginBottom: "10px" },
-    impactDesc: { fontSize: "0.9rem", color: "#64748b", lineHeight: "1.6" },
+    impactTitle: { fontSize: "1.1rem", fontWeight: "700", color: "#1C1917", marginBottom: "10px" },
+    impactDesc: { fontSize: "0.9rem", color: "#78716C", lineHeight: "1.6" },
 
     // ── Testimonials ──
     testimonialsSection: {
       padding: "90px 40px",
-      background: "linear-gradient(135deg, #f0abfc 0%, #a5b4fc 100%)",
+      background: "#ffffff",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
+      borderTop: "1px solid #FFEDD5",
     },
     testimonialsGrid: {
       display: "grid",
@@ -281,13 +284,14 @@ const HeroSection = () => {
       background: "white",
       borderRadius: "24px",
       padding: "32px 28px",
-      boxShadow: "0 4px 20px #f472b633",
+      boxShadow: "0 4px 20px rgba(249,115,22,0.08)",
+      border: "1px solid #FFEDD5",
       transition: "transform 0.25s ease, box-shadow 0.25s ease",
       cursor: "pointer",
     },
     testimonialText: {
       fontSize: "0.97rem",
-      color: "#475569",
+      color: "#57534E",
       lineHeight: "1.7",
       marginBottom: "24px",
       fontStyle: "italic",
@@ -297,19 +301,19 @@ const HeroSection = () => {
       width: "48px",
       height: "48px",
       borderRadius: "50%",
-      background: "linear-gradient(135deg, #22c55e, #3b82f6)",
+      background: "linear-gradient(135deg, #F97316, #EA580C)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
       fontSize: "1.5rem",
     },
-    testimonialName: { fontSize: "0.95rem", fontWeight: "700", color: "#1e293b" },
-    testimonialRole: { fontSize: "0.82rem", color: "#94a3b8" },
+    testimonialName: { fontSize: "0.95rem", fontWeight: "700", color: "#1C1917" },
+    testimonialRole: { fontSize: "0.82rem", color: "#A8A29E" },
 
     // ── CTA ──
     ctaSection: {
       padding: "90px 40px",
-      background: "linear-gradient(135deg, #6366f1 0%, #f472b6 100%)",
+      background: "linear-gradient(135deg, #F97316 0%, #EA580C 100%)",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
@@ -324,7 +328,7 @@ const HeroSection = () => {
     },
     ctaSubtitle: {
       fontSize: "1.1rem",
-      color: "rgba(255,255,255,0.85)",
+      color: "rgba(255,255,255,0.90)",
       marginBottom: "40px",
       maxWidth: "560px",
       lineHeight: "1.7",
@@ -332,7 +336,7 @@ const HeroSection = () => {
     ctaButtons: { display: "flex", gap: "20px", flexWrap: "wrap", justifyContent: "center" },
     ctaPrimaryBtn: {
       background: "white",
-      color: "#16a34a",
+      color: "#EA580C",
       border: "none",
       padding: "16px 36px",
       borderRadius: "12px",
@@ -345,7 +349,7 @@ const HeroSection = () => {
     ctaSecondaryBtn: {
       background: "transparent",
       color: "white",
-      border: "2px solid rgba(255,255,255,0.6)",
+      border: "2px solid rgba(255,255,255,0.7)",
       padding: "14px 34px",
       borderRadius: "12px",
       fontSize: "1rem",
@@ -372,7 +376,7 @@ const HeroSection = () => {
             <div style={s.buttons}>
               <motion.button
                 style={s.primaryBtn}
-                whileHover={{ scale: 1.07, boxShadow: "0 12px 32px #f472b633" }}
+              whileHover={{ scale: 1.07, boxShadow: "0 12px 32px rgba(249,115,22,0.35)" }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => navigate("/register")}
               >
@@ -380,7 +384,7 @@ const HeroSection = () => {
               </motion.button>
               <motion.button
                 style={s.secondaryBtn}
-                whileHover={{ backgroundColor: "#f472b6", color: "white", borderColor: "#6366f1" }}
+                whileHover={{ backgroundColor: "#F97316", color: "white", borderColor: "#EA580C" }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => navigate("/about")}
               >
@@ -389,7 +393,7 @@ const HeroSection = () => {
             </div>
           </motion.div>
           <motion.div style={s.imageContainer} initial={{ x: 60, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ duration: 0.7 }}>
-            <motion.img src={foodImage} alt="FoodLink Illustration" style={s.image} whileHover={{ scale: 1.04, boxShadow: "0 24px 80px #6366f133" }} />
+            <motion.img src="/img1.jpg" alt="FoodLink Illustration" style={s.image} whileHover={{ scale: 1.04, boxShadow: "0 24px 80px #6366f133" }} />
           </motion.div>
         </div>
       </motion.section>
@@ -406,7 +410,7 @@ const HeroSection = () => {
             <motion.div
               key={i}
               style={s.stepCard(step.color)}
-              whileHover={{ scale: 1.06, boxShadow: `0 12px 40px ${step.color}55` }}
+              whileHover={{ scale: 1.06, boxShadow: "0 12px 40px rgba(249,115,22,0.20)" }}
               whileTap={{ scale: 0.98 }}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -433,7 +437,7 @@ const HeroSection = () => {
             <motion.div
               key={i}
               style={s.impactCard}
-              whileHover={{ scale: 1.06, boxShadow: "0 10px 30px #6366f133" }}
+              whileHover={{ scale: 1.06, boxShadow: "0 10px 30px rgba(249,115,22,0.18)" }}
               whileTap={{ scale: 0.98 }}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -459,7 +463,7 @@ const HeroSection = () => {
             <motion.div
               key={i}
               style={s.testimonialCard}
-              whileHover={{ scale: 1.05, boxShadow: "0 12px 32px #f472b633" }}
+              whileHover={{ scale: 1.05, boxShadow: "0 12px 32px rgba(249,115,22,0.20)" }}
               whileTap={{ scale: 0.98 }}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -487,7 +491,7 @@ const HeroSection = () => {
         <div style={s.ctaButtons}>
           <motion.button
             style={s.ctaPrimaryBtn}
-            whileHover={{ scale: 1.07, boxShadow: "0 12px 32px #6366f133" }}
+            whileHover={{ scale: 1.07, boxShadow: "0 12px 32px rgba(255,255,255,0.30)" }}
             whileTap={{ scale: 0.97 }}
             onClick={() => navigate("/register")}
           >
@@ -495,7 +499,7 @@ const HeroSection = () => {
           </motion.button>
           <motion.button
             style={s.ctaSecondaryBtn}
-            whileHover={{ backgroundColor: "#f472b6", color: "white", borderColor: "#6366f1" }}
+            whileHover={{ backgroundColor: "rgba(255,255,255,0.15)", borderColor: "white" }}
             whileTap={{ scale: 0.97 }}
             onClick={() => navigate("/contact")}
           >
